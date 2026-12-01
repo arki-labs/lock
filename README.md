@@ -1,4 +1,4 @@
-Read-only mirror of `@arki/lock` v0.2.2. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/lock. Published 2026-11-23 with provenance https://www.npmjs.com/package/@arki/lock/v/0.2.2#provenance.
+Read-only mirror of `@arki/lock` v0.2.3. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/lock. Published 2026-12-01 with provenance https://www.npmjs.com/package/@arki/lock/v/0.2.3#provenance.
 
 # @arki/lock
 
